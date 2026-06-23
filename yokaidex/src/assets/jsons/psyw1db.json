@@ -1,0 +1,4879 @@
+{"usen": [
+    {
+        "key": "SHARP3R",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SH1N1ER",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H3ALTH13R",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PR0T3CT10N",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MOOOOOOO",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C0URAG3",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MYST3RY",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STR3NGTH",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CHAR1SMA",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "WARMTH",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C00LN3SS",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W31RDN3SS",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CAG1N3SS",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Thank you",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TW0B1T5",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FOURB1T5",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "31GHTB1T5",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "AD0LLAR",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U4WH15P3R",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ST4NDUP",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ANDH0LL3R",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3TM3W1N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G00DLUCK",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G3TAG00D1",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PL3AS3W1N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1G00DTURN",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GH05TLY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3TH3R3@L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5P3CTR@L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PH@NT@5M",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "33R13",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "WR@1THL1K3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "UN34RTHLY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H4UNT3D",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5H@D0WY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "@PP@R1T10N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5P3CT3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5P1R1T",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5P00KY",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B1Z4RR3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "UNC@NNY",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MY5T3R10U5",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3N16M4T1C",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CRYPT1C",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PH@NT0M",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GH0STL1K3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "asc",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Ank",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ojXr",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HhZ7",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "cTvth",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "z4jy3",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ERGddj",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8RMtS9a",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "YKz58zb",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "cXBmoYmv",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "fkcKmC9o",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "tjG",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NaIx",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TwG",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rQYqwf",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "mJBJK",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C3j5rBs",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rAzkFDUV",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "HzK",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "hNcD",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "srsvv",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "2rBkYbb",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "uSF",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "cJxR",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "enyQKc",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "kHfynh5Y",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WdF",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "dqu",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "zDCJ",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Eqyf",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FPKZj",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F3FAcW9G",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "AkLdjF3",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "cjUwfYN",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "xDRt9n84",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Afx",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JSGpG",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MkE",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "h4QRad",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "sPFE",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Fxw4SnF",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "LWjsEP",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WakHxN5X",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "xyg",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "KsBP",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HtXLA",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T6hQXwz",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "gkH",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "KwPS",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "trzSf",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rFFP8m",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "zbMk2Cph",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"uses": [
+    {
+        "key": "AF1L4D4",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ABR1LL4NT4",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4LUD48L3!",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PR0T3G373",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "D@M1NAC10N",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1NTR3P1D3Z",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1NC0GN1T4",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D0M1N4NTE",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GL4M0R050",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3SM3R4LD4",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FRE2QU1T@",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1MP0S1BL3",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4GUD3Z4",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Gracias",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H1PHURR4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PALP1T4NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TREP1D4NTE",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CHEV3R3*",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DR4M4T12M0",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "2U2P3NS0",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4R4V1LL4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V3NC3D0R@",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "8UEN4SU3RT",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4C13RT0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SISEPU3D3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GR4N4M1G@",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F4NTASM4L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3SP3J12M0",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "32P3CTR4L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "*P@V0R02@",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S1N1E2TR4L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A2U2T4#0",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M42*4LL4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CR14TUR4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F3N0M3N0",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "!LUGUBR3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "32P1R1TUAL",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T3M3ROS@",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4C48R0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PES4DILLA!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "32P4NT0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1LUS0R10",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ANT1N4TUR4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "QU1M3R1C0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3CT0PLASM4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4NT42M4L",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pes",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "nEp",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "k7sa",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "EdUp",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "vOv8m",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "eB5co",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B1sEat",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P2uYaFA",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "alHGo3w",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PEFnai4o",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "nuSpa5eB",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "oNt",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B6Az",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "pVa",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rP6UOL",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "r7bPn",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "mTa8lik",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "AMon9Tis",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "r4m",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1AvO",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "2Lej8",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GUgst3a",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "InT",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Fb4E",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "m5RteB",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "IN6aPjCM",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Pq7",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Tp8",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M89T",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rdV1",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "RaT2R",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Ru3Tbn6L",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Mol7uVA",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NUso8es",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "netwS9oc",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Rax",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "mivT8",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "tiN",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "p6ETgs",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "o5aR",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "UjnH4fq",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "m3lins",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "incabf6A",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "nmñ",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "tSch",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Oty4r",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pi8gQEs",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "po6",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "oCa5",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "pM1at",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ASur5D",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "2TgoDyET",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"usfr": [
+    {
+        "key": "TR4NCH4NT",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PR3C13UX",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3XP3R13NC3",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PR0T3CT3UR",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C05T4UD",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1NTR3P1D3",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MY5T3R13UX",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V1G0UR3UX",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CH4RM4NT",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4LTRU15T3",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T3N3BR3UX",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B1Z4RR3",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "45TUC13UX",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Merci",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H0URR4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5URPR3N4NT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3NL3V4NT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5UP3R5UP3R",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3C03UR4NT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5U5P3N53",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PR3N4NT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V41NQU3UR",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CH4NC3UX",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C35TP4RT1",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "646N4NT",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B0NC0P41N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3P3UR4NT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "350T3R1QU3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5P3CTR4L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "0CCULT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1RR33L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "35PR1T5",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "0B5CUR",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H4NT33",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "0MBR35",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5URN4TUR3L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5P3CTR35",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5PR1RT5",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4C4BR3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CUR13UX",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3TR4N63",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PR0D1613UX",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1N50L1T3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CH1M3R1QU3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F4NT0M35",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3CT0PL45M3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "fuz",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Jzo",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "zkWm",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TvZ8",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "cZrib",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "z6gt1",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ZAPvns",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "6FJeL3a",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFFF"
+    },
+    {
+        "key": "PMj25hf",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "jXZjvRib",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "qwnEpK8n",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "klE",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Tuyf",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "JnZ",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "yJFcvn",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "yIOJF",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M7h0nZr",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rGjcPOYI",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DiU",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "dVrN",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "polek",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8rDoNdd",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "oFJ",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "uFiX",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "lkjGFz",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "iScnzp6G",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "IxS",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "wxp",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "xROE",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Gpzo",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JKOZh",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z8FUxO3A",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SuMdiO7",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "aoSfjTR",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "mPZv6d20",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Kxz",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NDInZ",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KzX",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P8GNvd",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "iVJF",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Xif5OkN",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UTvcZE",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CizMwJ8Z",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "oru",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LxND",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TiNCE",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U4cKEor",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "irU",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LdPZ",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ghjEu",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rIFF6d",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "uhNe8Jsi",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"euen": [
+    {
+        "key": "K33N3R",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GL1TT3R",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1TAL1TY",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GUARD1AN",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B33FCAK3",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BRAVAD0",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3N1GMAT1C",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P0W3RFUL",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MAGN3T1SM",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GL0W1NG",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CH1LLY",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B1ZARR3",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CRAFT1N3SS",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Thanks!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L1V3LY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "THR1LL1NG",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H3CT1C",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GR00VY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DRAMAT1C",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T3NS10N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GR1PP1NG",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W1NN3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JACKP0T",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H3R3WEG0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B1GW1N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FR13NDSH1P",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SP00KY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UNR3@L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SP1R1T",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UNW0RLDLY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GH0UL1SH",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PH4NT0M",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SH4D3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B@NSH33",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4PP4R1T10N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0MB13",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P0LT3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G31ST",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H@UNT1NG",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "0DD1TY",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CR33PY",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SUP3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N@TUR@L",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F@NT@ST1C",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WR@1TH",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SP3CTR3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "jcs",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Dwg",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pjZa",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Qq36",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "cHqst",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "n2ab5",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "osbSAj",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5BXtK0j",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "z58FbY5",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YmvcXBmo",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "dctKmH2p",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rlG",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3Rz",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TmM",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "wZXqyg",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "JKuU3",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "D9jarGj",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "wAtkBFoN",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "RJs",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "sfnF",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "thjj5",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "2rBkYdd",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "jSg",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "vKcT",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "eQKcny",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "aVlyhm3T",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TbV",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Bqk",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "34t5",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "fyqE",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NNSJe",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "t3tLsY4R",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PjKshD2",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "XHyQDtb",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "lAWe7v62",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Ror",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JSGqG",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "DgK",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "j5WEsj",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "tHLO",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Upw4vCz",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KAitBP",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "HxN5Xik2",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "yxj",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JwNP",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KeA7g",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6TQhwXa",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "njT",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Az59",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "zewKi",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pBBO3r",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rdNk2Hqi",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"eues": [
+    {
+        "key": "F1L054",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BR1LL0",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1T4L1D4D",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GU4RD14N",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FU3RZ4",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BR4V4T4",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3N1GM4T1C4",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P0D3R0S4",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4GN3T1SM0",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R3SPL4ND0R",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FR14",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3XTR4Ñ4",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4STUC14",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Gracias",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1V4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3XC1T4NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4G1T4D4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GU4Y",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DR4M4T1C4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T3N510N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FA5C1N4NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4N4D0R4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SU3RT3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4T1N0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4G4N4R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4M15T4D",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R3P3LU5",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1LU50R14",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "35P1R1TU",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P4R4N0RM4L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFFF"
+    },
+    {
+        "key": "M4C48R4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4NT45M4L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "50M8R14",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3M8RUJ4D4",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4PAR1C10N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0M81",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F4NT45M4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G0R1C0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4LD1T4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RAR3Z4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5U5T0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CH4CH1",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N47UR4L",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4NT45T1C4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3CT0PL45M4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "35P3CTR0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pes",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "nEp",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "k7sa",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "EdUp",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "vOv8m",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "eB5co",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B1sEat",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P2uYaFA",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "alHGo3w",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PEFnai4o",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "nuSpa5eB",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "oNt",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B6Az",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "pVa",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rP6UOL",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "r7bPn",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "mTa8lik",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "AMon9Tis",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "r4m",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1AvO",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "2Lej8",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GUgst3a",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "InT",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Fb4E",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "m5RteB",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "IN6aPjCM",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Pq7",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Tp8",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M89T",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rdV1",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "RaT2R",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Ru3Tbn6L",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Mol7uVA",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NUso8es",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "netwS9oc",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Rax",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "mivT8",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "tiN",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "p6ETgs",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "o5aR",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "UjnH4fq",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "m3lins",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "incabf6A",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "nmñ",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "tSch",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Oty4r",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pi8gQEs",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "po6",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "oCa5",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "pM1at",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ASur5D",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "2TgoDyET",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"eufr": [
+    {
+        "key": "41GU1S33",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P41LL3TT3S",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1T4L1T3",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PR0T3CT10N",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MUSCL33",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BR4V0UR3",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3N1GM4T1K",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PU1SS4NT3",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4TTR4CT10N",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BR1LL4NT3",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FR1SQU3T",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3TR4NG3",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "RUS3",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Merci",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3NTR41N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P4LP1T4NT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TR3P1D4NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G3N1AL",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1NCR0Y4BL3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3XC1T4T10N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C4PT1V4NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4GN4NT3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GR0SL0T",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3N4V4NT",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C0UP2B0L",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4M1T13",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3FFR4Y4NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1RR33LL3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LLUS10N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3TH3R33",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFFF"
+    },
+    {
+        "key": "51N15TR3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4NT0M3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "0MBR3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CR34TUR3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M1R4G3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R3V3N4NT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3SPR1T",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FR4PP3UR",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TR0UBL4NT3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CUR10S1T3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H0RR3UR",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3XTR4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "0RD1N41R3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4NT4ST1K",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C4UCH3M4R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3CT0PL4SM3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "fuz",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Jzo",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "zkWm",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TvZ8",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "cZrib",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "z6gt1",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ZAPvns",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "6FJeL3a",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PMj25hf",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "jXZjvRib",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "qwnEpK8n",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "klE",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Tuyf",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "JnZ",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "yJFcvn",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "yIOJF",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M7h0nZr",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rGjcPOYI",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DiU",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "dVrN",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "polek",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8rDoNdd",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "oFJ",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "uFiX",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "lkjGFz",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "iScnzp6G",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "IxS",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "wxp",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "xROE",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Gpzo",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JKOZh",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z8FUxO3A",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SuMdiO7",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "aoSfjTR",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "mPZv6d20",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Kxz",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NDInZ",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KzX",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P8GNvd",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "iVJF",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Xif5OkN",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UTvcZE",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CizMwJ8Z",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "oru",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LxND",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TiNCE",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U4cKEor",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "irU",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LdPZ",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ghjEu",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rIFF6d",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "uhNe8Jsi",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"de": [
+    {
+        "key": "SCH4ERF3R",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GL1TZ3R",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1T4L1T4T",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5CHUTZ",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BUL3TT3",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T4PF3RK31T",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3H31M",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ST4RK",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4GN3T3N",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5CH31N",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FR05T1G",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B1Z4RR",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3R1553N",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Danke",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L3BH4FT",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4UFR3G3ND",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H3KT15CH",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4BG3F4HR3N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DR4M4T15CH",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5P4NNUNG",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F3553LND",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G3W1NN3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ABG354HNT",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L05G3HT5",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H4UPTPR315",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FR3UND3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3SP3N5T1G",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1RR34L",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G35P3N5T",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UN1RD15CH",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFFF"
+    },
+    {
+        "key": "UNH31ML1CH",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1LLU510N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5CH4TT3N",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H3UL3R",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TRUGB1LD",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K4DAV3R",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "D43M0N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M0N5T3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5PUK",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R43T53L",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GRU53L1G",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U3B3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N4TU3RL1CH",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4NTA513",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5CH3M3N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5P3KTRUM",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "tkf",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Wgd",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pqYs",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GgX8",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "hGfjb",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "z5tb2",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GGRfgt",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "9GNtE6b",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WQc43tr",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "eVFwmXnx",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rtqPoS9m",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ipF",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Hynq",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "EmK",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "tSLbcv",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "eKHGD",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W98eTxc",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "tBpzRCVF",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "XhP",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "zAoM",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "rlrjj",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8gUdTcc",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "wHL",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "qZsE",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "foaRLd",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "mIgzoi6Z",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DvB",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "fij",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "uXVH",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Sasg",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GLMUk",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7TEvY6U",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BjKgfX8",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "quRvgCO",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "nXEp4d92",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Hzr",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "KRFnf",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RzY",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "i1CAgj",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rBUS",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Cdg7NwS",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KEcaQL",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BowDyE8J",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "zgr",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LcVR",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BrHZD",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V4gAZdr",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ojR",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "UbDS",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "szdCo",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "wKKY6n",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "fgEx3Psr",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"it": [
+    {
+        "key": "AFF1L@t@",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "LUM1N0S@",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1T@L3",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GU@RD1A",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F0RT3",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "AUD@C1@",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3N1GMA",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P0T3NT3",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F@SCIN0",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R@D10S@",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FR3DD0",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5TR@N@",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SCALTR3ZZA",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Grazie",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1V@C3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ES@LT@NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FR3NES1A",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TR3NDY",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3M0Z10N3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T3NS10N3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "AVV1NC3NT3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V1TT0R1@",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1NC1TA",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "AND1AM0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1NC3RA1",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "AM1CIZ1A",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P@UR@",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1RR3AL3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SP1RIT0",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M1ST1CA",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFFF"
+    },
+    {
+        "key": "M@CABRA",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FANT@SM@",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "0MBR@",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STR3GA",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1S10N3",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M0STR0",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3N3RG1A",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3T3R3A",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T0RM3NT0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STRAN3ZZ@",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BR1V1D0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3XTRA",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PR0D1G10",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F@V0L0S@",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LLUS10N3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SP3TTR0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "dfp",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Ctg",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pyTb",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MwA6",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "qYlra",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "x9fj2",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "AOZblo",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5UYeX7c",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LKy39wq",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "iUValEgk",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "gefLbF7u",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "pwD",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Mtyu",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "QpA",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "zXNajb",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "vLLIS",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B7l5tHc",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "wFhiVBGT",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BkT",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "kYnI",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "oudxt",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3eHbUce",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "tGV",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "pQkL",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "lktUJx",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "pLdjth8R",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "EjX",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "igu",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "wPST",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HgtA",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PTGAn",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G8JCat4M",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DjTcbW2",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "lrPtsAH",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "vOWl7y97",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Hqn",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LWBsA",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YjP",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "n9BGef",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "aKJG",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Wgz7AsF",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UVpsHB",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JaePrG8N",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "txl",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LgNA",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HeBFP",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7kYWgz",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "bfQ",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ApHB",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "rgwDx",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "pJHY1v",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ixMf3Prj",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"ko": [
+    {
+        "key": "약해도강해진다",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "돈이왕창왕창",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "경험치가쭉쭉",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "가드는맡겨라",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "몸짱고양이",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "용맹한무사",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "불가사의한환상",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "호걸호걸갑옷",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "프리티한변덕",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "따끈따끈마음",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "어스름한장난",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "불쾌한어둠",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "뽀로롱한비늘",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "정말로 고마워요",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "두근두근겨울방학",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "여름방학을신나게",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "엄마를도와주자",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "아빠와대화를",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "친구들과사이좋게",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "편식은금물",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "일기는그날그날",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "요괴워치득템",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "모으자요괴메달",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "내친구지바냥",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "즐기자통신대전",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "교통신호를지키자",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "자기일은스스로",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "운동도열심히",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "자연을소중하게",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "까치까치설맞이",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFFF"
+    },
+    {
+        "key": "따뜻한크리스마스",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "새해에는건강을",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "물러가라동장군",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "새봄맞이대청소",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "새학기새마음",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "신경쓰여그아이",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "속편도잘부탁해",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "송편이좋아",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "떡국먹고한살더",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "기대만발어린이날",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "이벤트에나도참가",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "바다로산으로",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "소원을말해보아",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "선생님감사해요",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "청소를깨끗이",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "목욕이좋아요",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "지명수배요괴잡기",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "도깨비불둥실둥실",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "만나고파레전드",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "나의집사위스퍼",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "편리한에브리마트",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "휴삐로요괴휴식",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "핀을꽂아집중공격",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "필살냥이젤리펀치",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "두드리면충전완료",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "돌리면정화완료",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "쟈틴라",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "저뇌더",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "무으추닥",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "다토천7",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "보런아코파",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "매3요큐4",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "갠오므거다링",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "6아려츠0보",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "서노어80러맑",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "숭과수구인병또",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "메금트노붕키7바",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "언오누",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "크더다뱅",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "갓셔료",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "려허덜소엉농",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "수쇠엔화북",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "깃5피9맴심크",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "슴초르바피리어림",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "단오망",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "쓴봉멍다",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "돈골쓸고버",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8극카탕유버캐",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "믈녑살",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "신쩍른얼",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "혜고태살천씨",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "럭먀들아노파4저",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "역아너",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "허포트",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "죽바멍등",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "괴쩌혼굴",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "팔메시추동",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "꽃1슴5반기",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "바묵양각슨악1",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "풍호화지서바유",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "곤지귀면5명23",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "무와타",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "비투갑장파",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "정춰만",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "활9낚보노주",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "아요류학",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "엄철파8길난난",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "얼겨마러라업",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "행다겨츠폰다9노",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "뉴케툼",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "퍼베르한",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "벅이캐트이",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "스2깨래페용디",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "드래페",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "스버타스",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "볼어이끈욕",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "레오음오8트",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "포잇립마4장하스",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+],
+
+"ja": [
+    {
+        "key": "よわくてもつよくなる",
+        "effect": "Reversword",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "おかねザックザック",
+        "effect": "Golden Doll",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "けいけんちガボガボ",
+        "effect": "Mega Exporb",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "まもりはまかせろ",
+        "effect": "Guard Gem",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "マッスルなネコ",
+        "effect": "Beefy Bell",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "イサマシきモノノフ",
+        "effect": "Red Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "フシギなマボロシ",
+        "effect": "Yellow Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ゴーケツなヨロイ",
+        "effect": "Orange Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "プリチーなキマグレ",
+        "effect": "Pink Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ポカポカなココロ",
+        "effect": "Green Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ウスラカゲなイタズラ",
+        "effect": "Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ブキミーなヤミ",
+        "effect": "Purple Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ウロコがニョロロン",
+        "effect": "Light Blue Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "どうもありがとう",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "まがさしちゃった",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ボーっとボーっと",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "いなせなふたり",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "せいなるつばさ",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "めざせおおあたり",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ビッグチャンス",
+        "effect": "Excitement Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "みんなでよもう",
+        "effect": "Excitement Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ほしにねがいを",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "いつつのきせき",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "めざせせかいいち",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ようかいパラダイス",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ともだちのわ",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "あいた",
+        "effect": "Slither Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ほねぱ",
+        "effect": "Hunger Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "まやから",
+        "effect": "Meow Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "いぬた２",
+        "effect": "Granny Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "うれえろお",
+        "effect": "Horse Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "て０のい１",
+        "effect": "Mane Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ないろちはか",
+        "effect": "Hood Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "３しきは１れ",
+        "effect": "Wrinkly Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ていか６９はる",
+        "effect": "Katana Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ももでんごぴん",
+        "effect": "Papa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "おむかねにと７た",
+        "effect": "Tengu Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ごむみ",
+        "effect": "Cicada Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "くらとも",
+        "effect": "Mochi Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "れほぬ",
+        "effect": "Bird Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "のくよちせあ",
+        "effect": "Wannabe Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "れみむてた",
+        "effect": "Gambler Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ゆ３せ６うみて",
+        "effect": "Good Job Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "けあそふはいくて",
+        "effect": "Wild Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "たのこ",
+        "effect": "Cool Hair Prize",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ろにそう",
+        "effect": "Flutter Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "たもしゆけ",
+        "effect": "Shogun Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "９にをほひこけ",
+        "effect": "Kids' Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "せそり",
+        "effect": "Daze Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "にやつふ",
+        "effect": "Sack Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "いひのはめす",
+        "effect": "Kimono Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "らこみにのと８ね",
+        "effect": "Glasses Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "むはう",
+        "effect": "Buzz Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "みゆね",
+        "effect": "Kappa Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "はらをひ",
+        "effect": "Guardian Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "りらすゆ",
+        "effect": "Heart Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ぬうなせり",
+        "effect": "Master Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ぬ９ん２わき",
+        "effect": "Snake Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "なそひまいも７",
+        "effect": "Bottle Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "へゆろそひえく",
+        "effect": "Lion Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "つあらる１ぬ０３",
+        "effect": "Cloak Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "さなち",
+        "effect": "Hat Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "のくめぬい",
+        "effect": "Stilt Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "とれて",
+        "effect": "Stylish Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "み７そうきゆ",
+        "effect": "Stag Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "おなくぬ",
+        "effect": "Cupid Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "をろや８ぬくひ",
+        "effect": "Comedy Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "むぬふゆにく",
+        "effect": "Beetle Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "えひはてさゆ０ぬ",
+        "effect": "Darkness Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "きらり",
+        "effect": "Toothpick Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "れこしへ",
+        "effect": "Eel Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "のきんおへ",
+        "effect": "Shark Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "な６ちあいせそ",
+        "effect": "Demon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "えほこ",
+        "effect": "Seaweed Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "よいおた",
+        "effect": "Dragon Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "をひやえさ",
+        "effect": "Shell Trophy",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ぬわけま４ひ",
+        "effect": "Triclops Trophy",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "へこえま１ちうへ",
+        "effect": "Cyclops Trophy",
+        "bgcolor": "#FFF"
+    }
+]}

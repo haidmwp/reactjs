@@ -1,0 +1,1489 @@
+{"en": [
+    {
+        "key": "BR1GHTD0LL",
+        "effect": "Platinum Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B1GB0NUS",
+        "effect": "Holy Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R3DW4RR10R",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y3110WW1SP",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "OR4NJ4RM0R",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P1NKDR34M",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GR33NS0UL",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BLU3TR1CK",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PURP13D4RK",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4QU4SC4L3",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FU11B311Y",
+        "effect": "Belly Buster Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SUSH1T3MPU",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LOV3US4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R0CK3TP4W4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "YOK41W4TC8",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ST4RRYSK1",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L0TS0FLUCK",
+        "effect": "One-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y0K41L0VE",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K4NMHNN2K5",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J3RMZ6GDM8",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U9WD1D0BN7",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YY3KW2I51N",
+        "effect": "Golden Ticket 1",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K7RZHZ4IDN",
+        "effect": "Golden Ticket 2",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PRPLCHTESO",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z3NL1GHT3N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1NV1Z1BL3",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FR3SHV3G",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "DR1PP1NW3T",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W5T2AK8MM6",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RK3HM9MON7",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A4NWT3MM5K",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S7M4AT2N8W",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MY3RN7FT5M",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HH6YT2HY4U",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7RK9NS2NW",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NM7TT5HY6N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WS6MC2UN8T",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N9MI7SK3HR",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MN5WT8HE2N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y6UT3MN5AS",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SH4YT2MK7R",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MT8WU4RN3I",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y2KT5SR9NK",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YHSSFMTCH1",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FKUHHFN9C2",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HSRMT4KSHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1KUYHN6YIM",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STYST8HFHS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SW2RYSSORF",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K2SHMAKSYC",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "STT3KKCHTT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OHN46TKHNH",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SKURK7TTHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KK2KUH4MTY",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SSNYHWT8ST",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MMNUNHSS9H",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SM5NFSFHTS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KAHNSN2KAT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R9DR3H7VZA",
+        "effect": "∞ Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    }
+],
+
+"es": [
+    {
+        "key": "PL4T1N0",
+        "effect": "Platinum Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SUP3R0RB3",
+        "effect": "Holy Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "35C4RL4TA",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D0R4D0",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4ND4R1N",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5U3Ñ0R054",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4LM4V3RD3",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TRUC04ZUL",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V10L3T4",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4ZULCL4R0",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "54C14D0",
+        "effect": "Belly Buster Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SUSH1T3MPU",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LOV3US4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4L4C71C0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "YOK41W47C8",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "35TR3LL4D0",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4F0RTUN4D0",
+        "effect": "One-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YOK41M0L4",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K4NMHNN2K5",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J3RMZ6GDM8",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U9WD1D0BN7",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YY3KW2I51N",
+        "effect": "Golden Ticket 1",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K7RZHZ4IDN",
+        "effect": "Golden Ticket 2",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PRACRETEPI",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LUM1N4D0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "1NV151BL3",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4FRUT4D0",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3MP4P4D0",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W5T2AK8MM6",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RK3HM9MON7",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A4NWT3MM5K",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S7M4AT2N8W",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MY3RN7FT5M",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HH6YT2HY4U",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7RK9NS2NW",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NM7TT5HY6N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WS6MC2UN8T",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N9MI7SK3HR",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MN5WT8HE2N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y6UT3MN5AS",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SH4YT2MK7R",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MT8WU4RN3I",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y2KT5SR9NK",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YHSSFMTCH1",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FKUHHFN9C2",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HSRMT4KSHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1KUYHN6YIM",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STYST8HFHS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SW2RYSSORF",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K2SHMAKSYC",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "STT3KKCHTT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OHN46TKHNH",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SKURK7TTHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KK2KUH4MTY",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SSNYHWT8ST",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MMNUNHSS9H",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SM5NFSFHTS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KAHNSN2KAT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R9DRH7VZ",
+        "effect": "∞ Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    }
+],
+
+"fr": [
+    {
+        "key": "P0UP33PT",
+        "effect": "Platinum Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GR05B0NU5",
+        "effect": "Holy Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4M1R0UG3",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "LU3URJ4UN3",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "0R4NG34RMR",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R3V3R053",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4M3V3RT3",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4RC3BL3U3",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PRFDV10L3T",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BL33C41LL3",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PL1L4P4N53",
+        "effect": "Belly Buster Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SUSH1T3MPU",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LOV3US4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FU5334G0G0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "YOK41W4TCH",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NU1T3T01L3",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3NV31N3",
+        "effect": "One-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4M0URY0K41",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K4NMHNN2K5",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J3RMZ6GDM8",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U9WD1D0BN7",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YY3KW2I51N",
+        "effect": "Golden Ticket 1",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K7RZHZ4IDN",
+        "effect": "Golden Ticket 2",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PRPLCATEIN",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K4RM4G15T",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L1MP1D3",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L3GUM35",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TR3MP3",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W5T2AK8MM6",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RK3HM9MON7",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A4NWT3MM5K",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S7M4AT2N8W",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MY3RN7FT5M",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HH6YT2HY4U",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7RK9NS2NW",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NM7TT5HY6N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WS6MC2UN8T",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N9MI7SK3HR",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MN5WT8HE2N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y6UT3MN5AS",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SH4YT2MK7R",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MT8WU4RN3I",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y2KT5SR9NK",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YHSSFMTCH1",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FKUHHFN9C2",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HSRMT4KSHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1KUYHN6YIM",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STYST8HFHS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SW2RYSSORF",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K2SHMAKSYC",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "STT3KKCHTT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OHN46TKHNH",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SKURK7TTHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KK2KUH4MTY",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SSNYHWT8ST",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MMNUNHSS9H",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SM5NFSFHTS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KAHNSN2KAT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R9DR3H7VZA",
+        "effect": "∞ Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    }
+],
+
+"de": [
+    {
+        "key": "H3LL3PUPP3",
+        "effect": "Platinum Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GRO55BONU5",
+        "effect": "Holy Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ROTKR13G3R",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G3LBH4UCH",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "OR4NGRU35T",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RO54TR4UM",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GRU3NS33L3",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BL4UTR1CK",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L1L4DUNK3L",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4QU4W44G3",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B4UCHVOLL",
+        "effect": "Belly Buster Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5U5H1T3MPU",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LOV3US4",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R4K3T3LO5",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "YOK41W4TCH",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "VOLL5T3RN3",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GLU3CK4UF",
+        "effect": "One-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YOK41LOV3",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K4NMHNN2K5",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J3RMZ6GDM8",
+        "effect": "Special Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U9WD1D0BN7",
+        "effect": "Special Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YY3KW2I51N",
+        "effect": "Golden Ticket 1",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K7RZHZ4IDN",
+        "effect": "Golden Ticket 2",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PRKNAUTEHI",
+        "effect": "One-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DH4RM3NT",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UN51CHTB4R",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GRU3NZ3UG",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TROPFN455",
+        "effect": "Ghastly Fragment",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W5T2AK8MM6",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RK3HM9MON7",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A4NWT3MM5K",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S7M4AT2N8W",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MY3RN7FT5M",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HH6YT2HY4U",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7RK9NS2NW",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NM7TT5HY6N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WS6MC2UN8T",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N9MI7SK3HR",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MN5WT8HE2N",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y6UT3MN5AS",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SH4YT2MK7R",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MT8WU4RN3I",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y2KT5SR9NK",
+        "effect": "Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YHSSFMTCH1",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FKUHHFN9C2",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HSRMT4KSHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1KUYHN6YIM",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STYST8HFHS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SW2RYSSORF",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K2SHMAKSYC",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "STT3KKCHTT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OHN46TKHNH",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SKURK7TTHT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KK2KUH4MTY",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SSNYHWT8ST",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MMNUNHSS9H",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SM5NFSFHTS",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KAHNSN2KAT",
+        "effect": "Sanguine Stone",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R9DR3H7VZ4",
+        "effect": "∞ Iron Ogre Stone",
+        "bgcolor": "#B2B2B2"
+    }
+],
+
+"it": [
+    {
+        "key": "B4MPL4T1N0",
+        "effect": "Pergushin Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GR4NB0NUS",
+        "effect": "Pergushin Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "GU3RR0SS0",
+        "effect": "Pergushin Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G14LL05F3R",
+        "effect": "Pergushin Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4RM4R4NC10",
+        "effect": "Whinona Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S0GN0R0S4",
+        "effect": "Whinona Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4N1M4V3RDE",
+        "effect": "Throne Wiper Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TRUCC0BLU",
+        "effect": "Throne Wiper Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SCUR0V10L4",
+        "effect": "Percrushionists Sl.",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4CQU4ZZURA",
+        "effect": "Percrushionists Sl.",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P4NC14P13N",
+        "effect": "Cutta-nah Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SUSH1T3MPU",
+        "effect": "Cutta-nah Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LOV3US4",
+        "effect": "Cutta-nah-nah Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R4ZZ0P0W3R",
+        "effect": "Cutta-nah-nah Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "YOK41W4TC8",
+        "effect": "Irewig Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4L4SS14",
+        "effect": "Irewig Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CH3F0RTUN4",
+        "effect": "Castelius Max Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y0K41L0VE",
+        "effect": "Sarchopha. Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K4NMHNN2K5",
+        "effect": "Showbonyan Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J3RMZ6GDM8",
+        "effect": "Platinos Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U9WD1D0BN7",
+        "effect": "Panja Pupil Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YY3KW2I51N",
+        "effect": "Panja Pupil Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K7RZHZ4IDN",
+        "effect": "Panja Pupil Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PRIBSFTESO",
+        "effect": "Panja Pupil Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1LLUM1N4ZN",
+        "effect": "Panja Pupil Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N0NM1V3D1",
+        "effect": "Slacka-slash Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V3RDFR3SC4",
+        "effect": "Slacka-slash Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SP3TTR4QU4",
+        "effect": "Takoyakid Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W5T2AK8MM6",
+        "effect": "Takoyakid Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RK3HM9MON7",
+        "effect": "Takoyakid Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A4NWT3MM5K",
+        "effect": "Takoyakid Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S7M4AT2N8W",
+        "effect": "Takoyakid Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MY3RN7FT5M",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HH6YT2HY4U",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7RK9NS2NW",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NM7TT5HY6N",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WS6MC2UN8T",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N9MI7SK3HR",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MN5WT8HE2N",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y6UT3MN5AS",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SH4YT2MK7R",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MT8WU4RN3I",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y2KT5SR9NK",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YHSSFMTCH1",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FKUHHFN9C2",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HSRMT4KSHT",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "1KUYHN6YIM",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "STYST8HFHS",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SW2RYSSORF",
+        "effect": "Pallysol Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K2SHMAKSYC",
+        "effect": "Lunie Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "STT3KKCHTT",
+        "effect": "Lunie Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OHN46TKHNH",
+        "effect": "Lunie Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SKURK7TTHT",
+        "effect": "Lunie Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KK2KUH4MTY",
+        "effect": "Lunie Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SSNYHWT8ST",
+        "effect": "Lunie Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MMNUNHSS9H",
+        "effect": "Lunie Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SM5NFSFHTS",
+        "effect": "Lunie Soul",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KAHNSN2KAT",
+        "effect": "Lunie Soul",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R9DR3H7VZA",
+        "effect": "Lunie Soul",
+        "bgcolor": "#B2B2B2"
+    }
+]}

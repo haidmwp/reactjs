@@ -1,0 +1,8230 @@
+{"usen": [
+    {
+        "key": "G1MM3@D0LL",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M3G@3XPPLZ",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BR@V3&B0LD",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MY5T3R13S!",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T0UGHBR3@K",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S0CH@RM1NG",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "AW@RMH3@RT",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "THR0WSH@D3",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "D@RK&E3RI3",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SL1PPYSL0P",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "friends",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NY@ND3RFUL",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SP@RKL1NG!",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GL1TZYGL@M",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MYFR13NDS!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5P01NTST@R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NY@N15M30W",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "LCK2WH15PR",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J1B@NY@N!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3V3RYWH3R3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4S9S2I6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I3V5N9O6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U7L4N6L3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F6S7L9Z7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F2Z3U5T7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5N0D6V2",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S7O3N8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N0J3B8T9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7P9U9T3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N7I4U0",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5P2T4O6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z7P4J8T4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7F8S5V9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0S5I3D3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N8L0O9N4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6N4P3O7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I6N3S0L5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7L6I9D7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6O7N2B4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5S2S8T5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7N7T7D2",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J4S4T2I5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2S9I5Z9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9Z8I6L3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S3T7V9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D0T8L7P9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L8Z5T9P7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8L6U4D4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5Z3T9J3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S6U2U8O7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z7L6Z0O7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I9N8O9T9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5O7I9L5",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3S6N0I6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7B0I3O8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4O6S6O8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L6O2S0Z3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0S5S6S6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5N0N9Z2",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S2D9I5N3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9T7J8L3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P3D6N4L7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B7L6S8N7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U5O9L5N7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O7G2T9L7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3D7N6L0",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3S8G9G7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I7D7O2L7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4N3N5U6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T6P8I8J8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7T7Z9O4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0I5N0J9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4T5Z9N5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P5Z8L7T2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0I9L9T6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4T9N8L5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B9U3O9T8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B3O2Z7U9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3T9N3U6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S5F8V8O8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2U3J3D2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5I3O8G5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N3U8Z7V8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9T8S7N7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9L8V3L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8V6S3L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F6O7D6T9",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N9V8I8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O8Z6O6O5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4F8L6T6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S8J4D8I4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V7B5I7T3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z0O5D4N6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8S6U3N4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S0Z4O2L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0V5P9I0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B4L2L7Z7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O8N8N7I2",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8L7O2O4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J7I7U3N6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4L9Z8L7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4P3O4S5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7T3Z3Z0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5P0S6I4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4J2T6T6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I6L0J6J7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J6N9O6N6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F6I3J7O9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T2S4S5D5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3Z5O4Z6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5L0O3P5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6L6O0Z3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P3S4N2L7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4D6D9Z4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I9I3D7O3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U9L4I5O8",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5T8T4L3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9T3L3L6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N6I6U9G9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4U6I6U5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4T9G9S9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5L5I4L3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V7U6I9B5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3Z6T5O4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4D9S8T3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3G5P3Z5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O0O4O4O7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D2O6O8I5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B2F4O0V2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L9S3Z4I4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z2I7N4T8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8B5Z6T6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V8L5L5L8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z9I3U9N2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5F4L7O5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S4L7P3S0",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9I4I4F6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8D8N9L2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6N7T2Z4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4D4N7S6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J5Z7Z3L6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3L8O4T8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8I9I9I8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7J5V9P2",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L4O5L3L5",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7I5Z7N3",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B6O6F4N6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5U4O6N9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5V3D4Z6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L6S4I5N4",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V6Z7L6N7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U0O8U6I7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T6O3O8Z9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O4Z3U3U8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4I0N8O8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T4I7Z4O8",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5T6S6B6",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V7V3F7O4",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O9L9O5N0",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4O0Z3J4",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3S8U2T0",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T2V8Z6O5",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4O2L9L8",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0V3U7U5",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"euen": [
+    {
+        "key": "D0LLPLZ",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "XPPLZ",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BR@V3RY",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MY5T3RY",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "RE51L13NC3",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CH@RM",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H3@RT1N3SS",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SH@D1N3SS",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "E3R1N3SS",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SL1PP1N3SS",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "world",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NY@NT@ST1C",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SP@RKL3S!",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SUP3RCUTE",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B3STM@T3S",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F1V3ST@R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NY@NNY@N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G0WH1SP3R!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F3L1NEP@L",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "@LL@R0UND",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "4S7S2I6B",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A5V5N9H0",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F2V4N6L2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "XG7SW9Y5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3U5T7FZ2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5N0DG43",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P7N8N0S7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M0K3B8V7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7P9B0T3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I40UIG61",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P52T4OZ6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z7P4C4T4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7F9S5V2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0S5GH02",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S8L0D2N5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6N4K23X",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3S0L5WS4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T2J4I9D7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6Q7R2B3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "15S2Z7DA",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T2A7T7B5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I5S4T2J4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C1K4I5Q9",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3S9Z8I6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N90S3T7V",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8D0TL7P4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9L8Z5P7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B8L6U3D5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LUZ3T9D3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U2U8S6O7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y86LZ0O6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A2M8I9T3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6J9LO5O5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S3L6N6I0",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P4X0H2O0",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5W6S4H7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O1S0Z3L6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U0G4S4S4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M0N5N9Z3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "9I5D2DN3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T8L39T7J",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K4S7P1J5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B7Q6T8N7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U5O9L7N5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "2T9L7O7G",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D3G3N6L1",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I3U8F9F7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J6B2L3L7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T1O6N5V6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8I8J8T6P",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "9O4L7U7Z",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "LO15N0J9",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "04T5Z9NS",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y4Z5L7T3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0L9I9T6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8T9M4L5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O9TB9U38",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C2P1A6V8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A9B4Z3V6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5SF8V80B",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q4F7N12B",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5LI3O85G",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U8Z7V8F6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8S7N7XC4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V3L4V28Q",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L9V6S3L5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F607I66H",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V8IG9K9F",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "08Z6P6O2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M5F8L6T1",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S8V2T8I4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5F7T3IG4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z0O5DAB6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V5S0T3N4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S1Z4O23L",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ZOVS891O",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L2B4L721",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3GA8N7I2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2O4I8M2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HJ45U3N6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T3L8Z9S7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4PE045S",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S3Z3Z07T",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0S6I45P",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T5J2T6U9",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I6O0J6J7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N6B9O6R6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R7I3J70P",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A1S2D3F4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H9Z5Z4X6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5L0O3P5I",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "6L6K0Z3R",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3S4N5L6B",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "4X6D9Z4L",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "9F2E7O3J",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "9B4I5O8D",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6X7T1L7S",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "9T5E3L3L",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6I6U9G9N",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "6I6U5N4U",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "7G9S9O7N",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5I4L3X5Z",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6I9B5S2W",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3Z6T4O4X",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "8T3S4D9S",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O325PGV2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O004ORO9",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D236OPI5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B234OTV2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L973ZQI4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z217NNT8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L855ZAT6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V805LUL8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z923BRN2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I534LPO5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S447PPS0",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S964IHF6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N818NJL2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S647TZZ4",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N434EPS6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J537ZIL6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L368OFT8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I879ISI8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N755VKP2",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L415LSL5",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N775ZKN3",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B686FBN6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L524OYN9",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L573DAZ6",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P895LID8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V607LHN7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B018URO7",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T643OVZ9",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O4G3UQU8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O440NQH8",
+        "effect": "Traveler's Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A4I3Z4D8",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W5T1S6R6",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q7V8F7J4",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V9L0O5D0",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M4O3Z3C4",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "X3S7U2Y0",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I2V6Z6F5",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "E4O1L9J8",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R0V4U7H5",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"es": [
+    {
+        "key": "D4M3MUÑ3C0",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "QU13R03XP",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V4L3R05O",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M15T3R105@",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F0R74CH0N",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "QU3GU4P@",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3N71L",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "50M8R45",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z1N1357R@",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5335C4P4N",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "amigos",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "¡G3NY4L!",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C0M08R1LL4",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "QU3M0N4D4",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M154M1G05",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "53S7R3LL45",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NY@NM14U",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5U3R7UD0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "¡J18@NY@N!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "70D05L4D05",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4S9S2IG",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I3V5N9OR",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U7L4N6L7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F6S7L9ZE",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F2Z3U5T7C",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5N0D6V8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S7O3NP",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N0J3B8TS",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7P9U9T0",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N7I4U9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5P2T4O3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z7P4J8T1",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7F8S5VY",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0S5I3DH",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N8L0O9N5",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6N4P3OQ",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I6N3S0L6",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7L6I9D2",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6O7N2B8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5S2S8T0",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7N7T7D4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J4S4T2I7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2S9I5Z4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9Z8I6LF",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S3T7VA",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D0T8L7PO",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L8Z5T9PJ",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8L6U4D5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5Z3T9J8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S6U2U8ON",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z7L6Z0OU",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I9N8O9TG",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5O7I9L4",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3S6N0IL",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7B0I3O1",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4O6S6O9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L6O2S0Z6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0S5S6SM",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5N0N9Z0",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S2D9I5N8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9T7J8LK",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P3D6N4L9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B7L6S8NL",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U5O9L5N5",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O7G2T9L8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3D7N6L9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3S8G9GJ",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I7D7O2LT",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4N3N5UB",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T6P8I8JL",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7T7Z9O2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0I5N0J0",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4T5Z9NS",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P5Z8L7TX",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0I9L9TV",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4T9N8LD",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B9U3O9TA",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B3O2Z7U6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3T9N3U3",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S5F8V8O5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2U3J3DZ",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5I3O8G0",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N3U8Z7V1",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9T8S7N4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9L8V3LT",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8V6S3LQ",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F6O7D6TE",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N9V8I3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O8Z6O6OB",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4F8L6TC",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S8J4D8I5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V7B5I7TW",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z0O5D4N4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8S6U3N3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S0Z4O2LN",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0V5P9IH",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B4L2L7Z9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O8N8N7I3",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8L7O2OH",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J7I7U3N2",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4L9Z8L8",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4P3O4S3",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7T3Z3ZF",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5P0S6IO",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4J2T6T4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I6L0J6J1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J6N9O6NP",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F6I3J7O4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T2S4S5DG",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3Z5O4Z9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5L0O3P9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6L6O0Z7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P3S4N2LU",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4D6D9Z6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I9I3D7OM",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U9L4I5O4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5T8T4L1",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9T3L3LG",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N6I6U9GS",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4U6I6UA",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4T9G9SB",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5L5I4L5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V7U6I9BQ",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3Z6T5OF",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4D9S8T9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3G5P3Z8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O0O4O4O5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D2O6O8IJ",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B2F4O0V5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L9S3Z4IK",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z2I7N4T9",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8B5Z6TP",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V8L5L5LY",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z9I3U9N0",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5F4L7O7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S4L7P3SJ",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9I4I4F1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8D8N9LH",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6N7T2Z5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4D4N7S0",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J5Z7Z3L7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3L8O4TO",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8I9I9IL",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7J5V9P0",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L4O5L3L9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7I5Z7NS",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B6O6F4NH",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5U4O6NI",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5V3D4Z3",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L6S4I5N2",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V6Z7L6N8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U0O8U6I9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T6O3O8ZK",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O4Z3U3U4",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4I0N8O6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A241191G",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P1T2WUE",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "366OOP0",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R3LL3RD1N",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I7F0NT3C4R",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P4R4S7RIÑ0",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G0MT3LM0",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M483LS41",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C4SIG0MZ",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"fr": [
+    {
+        "key": "P0UP330R",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M3G@3XPSVP",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5IV41LL4NT",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MY5T3R3!",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TR0C05T4UD",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "51M1GN0N!",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3NT1LL355",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TR350B5CUR",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "5151N15TR3",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GL1554NT!",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "amis",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M1@GN1F1K",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3T1NCEL@NT",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "8R1LL@NT",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M3S@M1S!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5ET01L3S",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P13C35ET01",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CH@NC3WH1S",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J18@NY@N!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "0MN1PR35EN",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I6S2S9I4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3N5V9I6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7N4L6U3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5T8K0A8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3A4V6U8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H6O1E7W3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N1T8M4O9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N1K4C9U9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M8Q9V9U4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M9N8J5V1",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M6Q3U5M7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A8Q5K9U5",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N8G9T6W9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P1T6J4E4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N9M1N9M5",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7M5Q4N8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J7N4T1M6",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U8M7J9E8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T7P8N3C5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U6T3T9U6",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T8N8U7E3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K5T5U3J6",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P3T9J6A9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T9A9J7M4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N1T4U8W9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "E1U9M8Q9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M9A6U9Q8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U9M7V5E5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M6A4U8K4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7V3V9P8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A8M7A1P8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J8N9P9U8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P6P8J9M6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M4T7N1J7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M8C1J4P9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M5P7T7P9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M7P3T1A4",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M1T6T7T6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N6N1N9A3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T3E9J6N4",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U9U8K9M4",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q4E7N5M8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C8M7T9N8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V6P9M6N8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P8H3U9M8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P4E8N7M1",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P4T9H9H8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J8E8P3M8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T5N4N6V7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U7Q9J9K9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M8U8A9P5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M1J6N1K9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P5U6A9N6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q6A9M8U3",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N1J9M8U7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N5U8N9M6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C9V4P8U9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C4P3A8V9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N3U6O3T9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T6G9W9P9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P3V4K4E3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M6J4P9H6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V8Z7U8N3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T9U9T8N8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9M9W4M5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M9W7T4M5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G7P8E7U9",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P9N8W9J8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P9A7P7P6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M5G9M7U7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9K5E9J5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W8C6J8U4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A1P6E5N7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U9T7V4N5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T1A5P3M5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A1W6Q9J1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C5M3M8A1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P9N9P8J3",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J9M8P3P5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K8J8V4N7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T5M0A9M8",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H5Q4P5T6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T8U4A4A1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M6Q1T7J5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T5K3U7U7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J7M1K7K8",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K7N0P7N7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G7J4K8P9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U3T5T6E6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M4A6P5A1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J6M1P4Q6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P7M7P1A4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q4T5N3M8",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M5E7E9A5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J9J4E8P4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V0M5J6P9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M6U9U5M4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P0U4M4M7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7J7V0H9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N5V7J7V6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J5U0H9T0",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U6M6J5M4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W8V7J0C6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P4A7U6P5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T5E0T9U4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P4H6Q4A6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P1P5P5P8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "E3P7P9J6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C3G5P1W3",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M0T4A5J5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A1J8N5U9",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M9C6A7U7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W9M7M7M9",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A0J4V0N3",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J6G5M8P6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5M8Q4T1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T0J5J5G7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N9E9N1M3",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T7O8U3A5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O5E5N8T7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K6A8A4M7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M4M9P5U9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J9J4J5J8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8K6W0Q3",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M5P6M4M6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8J6A8O4",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C7P7G5O7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M6V5P7N0",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M6W4E5A7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M7T5J6O5",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W7A8M7O8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V1P9V7J8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U7P4P9A0",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P5A4V4V9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P5J1O9P9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U5J8A5P9",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P6U7T7C7",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W8W4G8P5",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P0M0P6N1",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M5P1A4K5",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P4T9V3U1",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U3W9A7P6",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P5P3M0M9",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P1W4V8V6",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"de": [
+    {
+        "key": "G1BN3PUPP3",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M3G@XP",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BL31BT@PF@",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MY5T3R1Ö5",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "53HRR0BU57",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S0CH@RM@NT",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6UT3SH3RZ",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5CH@TT3N",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6RU53L16",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "6L1T5CH16",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Freund",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NYUND3R8AR",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "6L1TZ1",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T0T@L5Ü55",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ME1NFR3UND",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "55T3RN3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NY@NM1@U",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "WH15P3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M1@UNY@N!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Ü83R@LL",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I2N6H8G6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I3N9F0K1",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U0F9J3B8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F0K8Z4E3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F5K9Ö7B6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5N0D5V2",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S2O3N8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N0J3C8T0",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L0P9U5T3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N7I3U0",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5P2T4K6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z7P3J8T4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7F8S5H9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0S5I3D9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N8L0I9N4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6N4P6O7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I6N3S0D5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7L6I0D7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6O7L2B4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5S2S8T6",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7N7T6D2",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J4S4L2I5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2S3I5Z9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9Z8I7L3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S4T7V9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D0T8L5P9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L8Z3T9P7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8R6U4D4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5Z3T7J3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S6U2I7O7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z7L6I0O7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I9N8O5T9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5O7I4L5",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3S6N0I7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7C0I3O8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4O6S7O8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L6O5S0Z3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0S5S7S6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5N0K9Z2",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S2K9I5N3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9T7J8L2",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P3D6J4L7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B7L6S3N7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U5Ö9L5N7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Ö7G2T9L7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3D7N7L0",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3S8G4G7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I7D7O3L7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4N3M5U6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T6P8I4J8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7T2Z9O4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0I5N6J9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4T5Z9L5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P5Z8K7T2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0I3L9T6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4U9N8L5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B9U3I9T8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A3O2Z7U9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3T9F3U6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S5F8V4O8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2W3J3D2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5I3O8G2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N3U8Z4V8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9T2S7N7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9L8V1L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8V6S9L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F6O7D5T9",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N9V1I8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O8Z6O6P5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4F8L6G6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S8J1D8I4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W7B5I7T3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z0O5D7N6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8S6P3N4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S0Z4O2L2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0V7P9I0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B4L2H7Z7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O8N2N7I2",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8L7O2U4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J7I7P3N6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4L9Z8P7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4P6O4S5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7T3Z7Z0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5P0S5I4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4J2T2T6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I6L0J6J5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J6N9O3N6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F6I3J3O9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T2S4S9D5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3Z5O1Z6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5L0O3W5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6L9O0Z3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P3S4N9L7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4D6X9Z4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I9X3D7O3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U9L4Z5O8",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5T8T4Y3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "X9T3L3L6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N6I6U0G9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4U6I2U5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4T9G8S9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5X5I4L3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V7U6I4B5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3Z6T2O4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4D9S8L3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3G5R3Z5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O0O4Ö4O7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D2O6Ä8I5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B2F4Ü0V2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L9S3X4I4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z2I7N3T8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8B2Z6T6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V8L5L5K8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z9I3P9N2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5F4L7Ü5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S4X7P3S0",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9I4I4X6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8D8Y9L2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6N7Ä2Z4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4D4Ü7S6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J5Z7Z3Z6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3L8O7T8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8I9I9I6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7J5V9P3",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L4Ö5L3L5",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7I5Z8N3",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B6O6F4M6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5U4Ö6N9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5V3G4Z6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L6S3I5N4",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V6Z7L3N7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U1O8U6I7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T6O3Ö8Z9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O4Z3U3Ü8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4I0N8Ö8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T4I7Z3O8",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5T6S7B6",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V7V3F7Ö4",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O9L9M5N0",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4O0Z1J4",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3S9U2T0",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T2V3Z6O5",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4O2M9L8",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0Z3U7U5",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"it": [
+    {
+        "key": "UN@BAMB0L@",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3SPH3R@M3G",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "@UD@C3",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M1ST&R10S@",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T0ST@",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SPL3ND1D@",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3N3R0S@",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "0SCUR@",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SP@V3NT0S@",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SFUGG&NT3",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "amici",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M3RAV1GL1@",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SPL3ND&NT3",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "LUC&NT3",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "@M1C1!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5ST&LL3",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NY@NM1@0",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "WH1SP&R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J1B@NY@N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "0VUNQU&",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5A6E7L1",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A4F1T9S4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S3T4C9A4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5S8H9F1",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y8Z1A6U3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W8M1P9X4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F5U1A3D4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J6G1Y7E5",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C7I1K6A4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F9Z1J3L2",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F8M8A6R1",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S4B8L3W7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W7V1H2O5",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T2Q1O6B5",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y0D5S9Y7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O2D7A6H1",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "D5Z1B3U7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V0J4F8S6",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A3V1T7L8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H4B7D5A1",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S0F7Y9F2",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q2D4C9S3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O0F1S6A7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P9Q1C2Y7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T1X1N9G4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A3G4B0J7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L6C1F4Q9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K6S1C7Q9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V2F0T7D9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I2X0A4R7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T4V1S2A6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O2A1S0C5",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T5F6S1A7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K2A0D4C7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q6D5F4T7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B7G8S5A1",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "D4F2R7A6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N6J4F1V0",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I9L4J2G0",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D4F7V9N1",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S1C0H6H7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8F4S2A3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L0A3S5D8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8S4H3U9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5D1E7Q3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y1H9K1D2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G2A7V1C0",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R8G4F5D8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R4F5A9S2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J5I4A1D2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z0D2S1A4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7G4A1S2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z9F4D1A2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W8F5K2J1",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M3C8B1P9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A7M1J4H9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C0V4P0U9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8B1V2Z3",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K6Z1Q7W4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S4F1C5D4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R7V1C2S8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I7K4J5H5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C1R7D4S5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0Q1O8J4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G5V1D2S1",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0I1U7Y1",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T7G4F1D2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D1Y0O7K4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R8G4F1D0",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P9L5S1W0",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T7G4B1V0",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W7F4G1T7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P0R5F2C0",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q9R7F4C0",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J2U5Y4R1",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R4F7V1X0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B4G5D2S0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U7Y8F2S6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "E7F4A0L6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P9M6S4H4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T5G1S3S0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L6N2A1D7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G4B1C2S1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F4V1C0A6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F9R4E7C1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0J1A6S4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "E7F4V0D5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q9A6D8G7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C0V2B7G7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B1G3F4C7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I0K2J4S9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q5D4C7E0",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S0F2G4D6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8B1D0A5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P6L2K4J7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A2S2D4F7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F9S5A1A7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G7D5S1A4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C4D8S9A5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8F4S1D5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F8D6V5F1",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F8A2D0G7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H2Y4R8S2",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K7U1U0S5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q9E5R1G0",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C7S0R7G1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J8F4S0R8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4J5S0A7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N1D5A9R7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M3H4S1A7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q6S4F7B8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y7R8A1F5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V2F4S9A7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P7F4A5D7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z2X1S4A8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q6S5D4C1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A9S1F7H4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L6J5G7G1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T7G4D6S1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P9L6S4A1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G4F5A1D2",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P6W1A0F7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P9O5S1A7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C0A1D8T9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N2Z5A7D7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7Q4A1D5",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H4G8F5S0",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A2S1V7B9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C0V4S7A9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P1J4S6W7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q7E4D1A2",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q1A5D7C8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P9I5A1X0",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R7E4A6X1",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V6F5A4S7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U8H5A1S4",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T4Q5A2S4",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9I8A1D2",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W7E8C2A4",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "E7D4A2S5",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N1B2B7A4",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I8K5S1D2",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1C2S6A9",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D6A7S1D5",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"nl": [
+    {
+        "key": "G33FM31P0P",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M3G@B@L@UB",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SUP3RBRAV3",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MY5T3R13US",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H33LT0UGH",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0CH@RM!NG",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G03DH3@RTY",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z33R5H@DY",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z3K3R33RI3",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SL1PP3R1G",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Vriend",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G3WY3LD1G",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F0NK3L3ND!",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z05T1JLV0L",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MNVR!3ND3N",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "5PUNTST3R",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NY@NM1@UW",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G3LUKWHSPR",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J1B@NK@T!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OV3R@L!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5T9F2H6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8Y9U9U6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U7I4A6D3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K3Y9S1B7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V4I0K6W6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "05A8K8Y1",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N1H9D9J2",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R5J4A7H2",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M7X3N5T4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S5R1T9K3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "X6E2B8C3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G1F5Y0P8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K3C9I1M7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H5F3G5B9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J8P4Y9T3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "R7G2A1O6",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5L5I0X3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q0B5W4Q4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4M4W3H1",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B1S2W5E0",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F9O2C7U3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J1X0J8A4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W8F0N3R3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "E9J7V7X3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A5E6J8K9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N1A2T2G5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z1U1P9W1",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B6E4A1X3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L1O7O4K2",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A3B7B5D0",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T7T6X1Z6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I1I0O5N0",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W6J0L1N6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9U0Y0A8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U7T7C6Z7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D7L3I2U0",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G3M2O6A5",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "X3V8G6R0",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L3V7Y6V8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S3F5O6X1",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U0A3C8P1",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K4Z5Y8T9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U6G2W2M6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y6M3T9I5",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z9Z3J1H4",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q8F7I9Z8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z1O2Y2J7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C4O9P8G8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9O4H6X4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J2A3Z6C7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M9G3B9W4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "X0J0W9J4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H8T7M6G1",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q0K4V7Z2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J2V8B6C8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J0T4Y3L8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y5C4F3V1",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H5B9Y1C0",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V5B1F4P2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U4E9E2M8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C0L0H9M0",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H3N5G3X9",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "G4U3P6H5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A5R9R8P6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W7F2J3T3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V0E9T7Y8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H5V8Y4M7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A0S8P9T5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q1J2R0I8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U4F6I7Y2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F6M0V4T6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I1Q7L5J3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H6F0M1I7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B7N9F1Q8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z6H1H7O2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T6C0K5G7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N2A3V8K0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S1Z0E2B4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F4Z3W0X1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D6S8K9Y5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9S7I4L7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M8S3T3R9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Y5U7Q3V0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "E5O0W1L1",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P6S8Z6A7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W2J8T6N3",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S0F2U7F5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9L3T1G0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "A0F8K1J9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U4I5Q6R3",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5X3F7T1",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N9O8N1D4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P2T6G4H7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U7U4W1K5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9B6D9M2",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F2K4R3U5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C3F6B3M1",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I5Z8R4Q4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S1N9K1G5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y4I4G0I0",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P4C9H7M5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C4L8E3N4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U0R6Y8T6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3G3W8G4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "R1V3H6V4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F3L6G8P7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H3X8D5G1",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M7T6P3A2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I9T3J1X8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "E8T1A0D9",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P5V0M4L5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S5O3U0G0",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T7C9G1J6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C6O8K4Y0",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M3W1U0O8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M1N1K8H4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q0S6O2Q5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K9G2G1M8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V6Q4B1P3",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L7B3B1F6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V9V2C8Y2",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J5C7U8C4",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "C2E3Q8C1",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W8X6U5T7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L2I4U6Y1",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K3K5A2Y9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0C9K3P5",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N2A1C7K9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z6D6L8O1",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T9V5V0B3",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U1J7Y8T9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Y8P2B0A4",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P6Z4C4K1",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q0H9D1G9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Q1Z9G5K1",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I0W2U6E3",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V1X5V1O0",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M4X2R3G7",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0T4E5A4",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "A5F8L6T2",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O8L5M8V2",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "X3H7J1C6",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B0X2S6T8",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K9K2C6D9",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"ru": [
+    {
+        "key": "X04YKYKLY",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HYWEH_XP",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B0UHCMEL",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "DYX_TAUH!",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "3AIIIUTA5",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "0BARTELEH",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DYIIIEBEH!",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "C0MHUTEL3H",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WYTK0BAT",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U3BOROTLUB",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DPY3bR",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HRIIIHEH!",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CBEPKAET!",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "04EHMUL",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DRYWBA!",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "3BE3D04KA",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "NY@NETOMRY",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "WH1SPER",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DWU6AKOT",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "UOKAIBE3DE",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T0012HJD",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SZCOIDMG",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "KUY9ZP1M",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "DH4TC7XM",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z2N0ATHA",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CTI5U8LR",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "OY8E1N12",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KXWWVXII",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z3XZHT3U",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Q47QXOGI",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5UQ4QWA",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "K0RZ4EIM",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "WMPTV8AE",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HUNROTRD",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "AH65JN40",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OH6PG5N8",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "MK59WY1G",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RTW6BONJ",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SDMPTGBZ",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P61OH6HO",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FAZNWFVQ",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "IV8KA13I",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "PNBH3ND1",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SU6HIROG",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "AJ0HTD6E",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OP6L2V5D",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "IWOHE5HW",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S4SJ0YKS",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U1SK17HA",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T0JG5EJD",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "HSAKUQRJ",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "GN8PKCV1",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "BNPA08KB",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "VICFAIGV",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DECZ5U9M",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CFU8KTWR",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "KU79JB06",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "QNROYWCE",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O57J5VWM",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "PLANAEAX",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5S69SJ9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "H5BSNHWB",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "YKVJ7M5G",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RHKRR5C3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "EZGH9IXK",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G3DMO8PQ",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FM4XULSE",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ZKSX1JD4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DIW3RQ3O",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "VKCZS8H8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DT4EDAZQ",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "IQM3WFF2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LU9GHXPJ",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FJ97FA92",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K364PLY3",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CTY5084K",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "AOILOOXJ",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "EHO2EH6M",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DLNRW6NN",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HHA7BHRK",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "M4GB374E",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "XO5JENBC",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F6SS1B9R",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NVBDE4KD",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "W7N7HZ1B",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "AF7RTC1O",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "RP00JD6T",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TZXMPAKT",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N9GWAUJ8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ASCZB656",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CY0JNGMD",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SH5TBUYA",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TQI6SUOK",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "TX0LGD95",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SF8AKM3L",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OG7J65KW",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "IYMMM5RH",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "RDAT56KD",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "HWYLJV7Y",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P0I2B7QB",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CL0A38BZ",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "W0I56B31",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "X06HX1VW",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HBYVNQTU",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "H3MEIU46",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "DKZ5I7JO",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V68QZ0KZ",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BRUOAHVW",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JNK1UKRT",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "IH6Z3P6J",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "XIDX4NR5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OMBTDFV4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O8X6WGS4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ZD4GML52",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "K102KI5Q",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F8MO1NBQ",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I9B7L76H",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KRTM9587",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "XC9UJC4Q",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "HEIZYKOI",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "FZSLGF25",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "JYOA9B8Y",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SVILVUN9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ABOYVKJ2",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "EYSVUO10",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U7SX66F7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "VW2BYVT2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "FESVJKTD",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5PSWW7P",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "KI5R3FUH",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SAFPZTD9",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NT4CMJ05",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JRD75P2V",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "CIQWND28",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "KOBWGGR3",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OZ7R8YGY",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B4Z1QTGL",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SV7Q8766",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "JWTYUKRZ",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J3EZPZ93",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "LTKN9S0N",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "IZ3XOTY9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "CX20X6LZ",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "MZEXGTCA",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I7V8D0DN",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "LSLG79L0",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V82KIJS5",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "WH6M11C2",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "KHDH820K",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SVOB3C1W",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "VHHMTC6Y",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "OMM5GN8L",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I0B2FL8O",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "NM2NR9O1",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "E0CDKP9V",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "M4RBW07J",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "SVA3FJ04",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ODMP0WQJ",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "DXCZX899",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "YE6B0H5U",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "TL3VX0YS",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "SJ6AR14G",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S26URMAH",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "BSI1HJ7Y",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"ko": [
+    {
+        "key": "인형이필요해요",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "경험치좀주세요",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "무사는용맹해",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "환상은불가사의해",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "갑옷은호걸호걸",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "변덕은프리티해",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "마음은따끈따끈",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "장난은어스름해",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "어둠은불쾌해",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "뽀롱뽀롱뽀로롱",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "세계는 친구",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "원더풀한냥이",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "반짝반짝작은별",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "최강의귀여움",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "요괴는모두친구",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "빛나는다섯개의별",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "게라게라포다냥",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "힘내라위스퍼",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "지박령지바냥",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "여기는요괴천국",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4S9S2I6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I3V5N9O6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "U7L4N6L3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F6S7L9Z7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F2Z3U5T7",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G5N0D6V2",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S7O3N8",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N0J3B8T9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7P9U9T3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N7I4U0",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5P2T4O6",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z7P4J8T4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N7F8S5V9",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0S5I3D3",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N8L0O9N4",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6N4P3O7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I6N3S0L5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T7L6I9D7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6O7N2B4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5S2S8T5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7N7T7D2",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J4S4T2I5",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2S9I5Z9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9Z8I6L3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0S3T7V9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D0T8L7P9",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L8Z5T9P7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8L6U4D4",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5Z3T9J3",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S6U2U8O7",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z7L6Z0O7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I9N8O9T9",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5O7I9L5",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3S6N0I6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7B0I3O8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4O6S6O8",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L6O2S0Z3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0S5S6S6",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N5N0N9Z2",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S2D9I5N3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T9T7J8L3",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P3D6N4L7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B7L6S8N7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U5O9L5N7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O7G2T9L7",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3D7N6L0",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3S8G9G7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I7D7O2L7",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4N3N5U6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T6P8I8J8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L7T7Z9O4",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L0I5N0J9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4T5Z9N5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "P5Z8L7T2",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N0I9L9T6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4T9N8L5",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B9U3O9T8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "B3O2Z7U9",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3T9N3U6",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S5F8V8O8",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O2U3J3D2",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5I3O8G5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N3U8Z7V8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S9T8S7N7",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9L8V3L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8V6S3L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "F6O7D6T9",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9N9V8I8",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O8Z6O6O5",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4F8L6T6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S8J4D8I4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V7B5I7T3",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z0O5D4N6",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T8S6U3N4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S0Z4O2L4",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z0V5P9I0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B4L2L7Z7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O8N8N7I2",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8L7O2O4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "J7I7U3N6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4L9Z8L7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "G4P3O4S5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S7T3Z3Z0",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5P0S6I4",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4J2T6T6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "I6L0J6J7",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J6N9O6N6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "F6I3J7O9",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T2S4S5D5",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3Z5O4Z6",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5L0O3P5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O6L6O0Z3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "P3S4N2L7",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4D6D9Z4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I9I3D7O3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U9L4I5O8",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5T8T4L3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O9T3L3L6",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "N6I6U9G9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4U6I6U5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I4T9G9S9",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T5L5I4L3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V7U6I9B5",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3Z6T5O4",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S4D9S8T3",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O3G5P3Z5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O0O4O4O7",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "D2O6O8I5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B2F4O0V2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L9S3Z4I4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "Z2I7N4T8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L8B5Z6T6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V8L5L5L8",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "Z9I3U9N2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I5F4L7O5",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "S4L7P3S0",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S9I4I4F6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N8D8N9L2",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "S6N7T2Z4",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N4D4N7S6",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "J5Z7Z3L6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L3L8O4T8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "I8I9I9I8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7J5V9P2",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L4O5L3L5",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "N7I5Z7N3",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "B6O6F4N6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L5U4O6N9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "L5V3D4Z6",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L6S4I5N4",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "V6Z7L6N7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "U0O8U6I7",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "T6O3O8Z9",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O4Z3U3U8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4I0N8O8",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T4I7Z4O8",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O5T6S6B6",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "V7V3F7O4",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O9L9O5N0",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "L4O0Z3J4",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O3S8U2T0",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "T2V8Z6O5",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "O4O2L9L8",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "O0V3U7U5",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+],
+
+"ja": [
+    {
+        "key": "こけしがほしいです",
+        "effect": "Golden Doll",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "けいけんちください",
+        "effect": "Mega Exporb",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "モノノフはいさましい",
+        "effect": "Red Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "まぼろしはフシギ",
+        "effect": "Yellow Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "よろいはゴーケツ",
+        "effect": "Orange Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "きまぐれプリチー",
+        "effect": "Pink Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "こころもポカポカ",
+        "effect": "Green Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "イタズラなウスラカゲ",
+        "effect": "Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヤミにきえるブキミー",
+        "effect": "Purple Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ニョロンニョロロン",
+        "effect": "Light-Blue Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "せかいはともだち",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "にゃんだふる",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "きらきらがーる",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "さいきょうかわいい",
+        "effect": "Glitzy Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ようかいはともだち",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "かがやくいつつのほし",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ゲラゲラポーだニャン",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "がんばれウィスパー",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "じばくれいジバニャン",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ようかいだらけ",
+        "effect": "Five-Star Coin",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヘ３レ８ラ１ヒ５",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ホ２ウ４ム８ネ５",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ト６キ３メ５ケ２",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "エ５ロ６ク８ヨ６",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "エ１ユ２タ４ソ６",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "フ４メ９チ５ウ１",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ミ９ル６ヌ２ム７",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ム９イ２ア７セ８",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "カ６オ８タ８サ２",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヌ８ミ６ヒ３タ９",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ム４オ１サ３ノ５",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヤ６オ３イ７ソ３",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "モ６エ７レ４ウ８",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ノ９レ４ヘ２チ２",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "メ７ケ９ニ８マ３",
+        "effect": "Traveler's Coin North",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヌ５マ３オ２ヌ６",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヘ５ム２レ９ケ４",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "サ６キ５ヘ８チ６",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ラ５ナ６マ１ア３",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "セ４ル１ラ７セ４",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ロ６マ６ソ６チ１",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "イ３ロ３サ１ヒ４",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヌ１ル８ハ４ユ８",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "レ８ユ７ハ５コ２",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "モ９レ２ス６ウ８",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "チ９セ７カ６オ８",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "コ７ユ４ソ８オ６",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "サ７コ５タ３チ３",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "カ４ユ２ソ８イ２",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ラ５タ１タ７ナ６",
+        "effect": "Traveler's Coin Northeast",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ユ６カ５ヨ９ネ６",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヘ８ミ７ニ８ソ８",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ニ４ヌ６ハ８コ４",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "キ２ル５ミ９ヒ５",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "コ６ア９ハ２ヌ７",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ク３ノ５ル５ネ７",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "キ５ニ１レ９ヨ２",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ク９ラ４ラ５ル５",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ム４ム９ミ８ヨ１",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ル１チ８ハ４メ２",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ス８サ６イ７ケ２",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "オ２チ５ム３ク６",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ア６コ５ロ７モ６",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ト４ノ８ク４ム６",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ニ６フ１ス８カ６",
+        "effect": "Traveler's Coin East",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ノ２チ６ミ５ク９",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヌ２ル７フ８フ６",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヒ６チ６ノ１キ６",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "レ３メ２マ４タ５",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "サ５オ７ホ７イ７",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ク６ス６ヤ８ノ３",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ク９ヒ４マ９イ８",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ナ３ス４ヤ８ミ４",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "オ４ヨ７キ６セ１",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "モ９ハ８コ８セ５",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ミ３ソ８ム７カ４",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ア８タ２ノ８ソ７",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ア２ヌ１ヤ６ト８",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ナ２サ８メ２ト５",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ラ４エ７ウ７ニ７",
+        "effect": "Traveler's Coin Central",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ネ１ト２イ２チ１",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "コ４ヒ２ヌ７フ４",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ミ２タ７ヨ６ウ７",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ル８ソ７ル６ム６",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ラ８カ７ウ２ケ３",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "カ７ウ５レ２カ３",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "エ５ニ６チ５ス８",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ニ８メ８ウ７ハ７",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ナ７ヤ５ネ５ノ４",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ケ３エ７コ５ソ５",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ロ７イ３チ７ヒ３",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ウ６ア４ホ６ソ２",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヨ９ニ４チ３メ５",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "サ７ル５ト２メ３",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ル９ヤ３ノ１キ３",
+        "effect": "Traveler's Coin West",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヤ９ウ４オ８ヘ９",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ア３コ１カ６ヨ６",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヌ７モ７マ６ハ１",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヒ７ケ６ナ１ニ３",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "イ６ハ６ト２ミ５",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ラ３キ８ヤ７キ６",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "フ３オ２ナ３ラ４",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "レ６ス２ユ２ヨ９",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ク４オ９ロ５ホ３",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ラ３イ１ソ５ソ５",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ハ５キ９イ５イ６",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "イ５メ８ニ５モ５",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "エ５ヒ２イ６ノ８",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ソ１レ３レ４チ４",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ク２ヨ４ネ３ヨ５",
+        "effect": "Traveler's Coin Mountain",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ホ４キ９ニ２オ４",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ネ５キ５ニ９ユ２",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "オ２ル３マ１コ６",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ケ３チ５チ８ユ３",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ホ８ヘ２チ６ネ２",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ト８キ３ヒ４ヌ７",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "カ４サ７セ３コ２",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ナ８ス２ケ２キ５",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "モ５ヘ５タ８フ８",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "マ３ト５ハ５タ４",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ハ３ソ８フ８ロ８",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ソ４ク４ヒ３キ２",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ウ６ト５ハ８ア４",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ノ２ユ５ス４ネ３",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "レ３チ８レ７セ２",
+        "effect": "Traveler's Coin South",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ヌ２フ４オ２ヨ４",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ネ９ナ３ヌ３ナ６",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "チ１ノ５ネ７ヒ４",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ア１エ３ネ９ウ１",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "コ８ラ２ヤ３ハ３",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヤ１ホ６ム３ソ７",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ケ７ア４ヤ５ソ５",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ウ７コ４ク４キ７",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ユ８ヘ２タ８モ１",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ホ４エ３ケ６ニ４",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ラ３コ６オ２ロ９",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ラ８ヒ３ハ３エ５",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "マ７チ７モ８コ１",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ロ５ム６ソ１ヤ３",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "モ３チ３マ６レ５",
+        "effect": "Traveler's Coin Midwest",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "イ４ユ６ヨ２コ５",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "コ２カ７ノ３サ７",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヘ７ヒ８ヒ８ヘ７",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "モ６イ４ウ８オ１",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ク３ヌ４コ２カ４",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ミ６ヘ４ユ６マ２",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ア５ニ５エ３メ５",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "キ４ト３ナ５モ８",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "キ４ウ２チ３ヨ５",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "カ５ロ３ヒ４ム３",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ウ５ヨ６カ５ミ６",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "タ９ノ７タ５ホ６",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ソ５ヌ２ノ７ユ８",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ノ３ユ２ト２ト７",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ナ３ヘ９モ７ノ７",
+        "effect": "Traveler's Coin Island",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "セ３ハ６ヤ３ニ７",
+        "effect": "Carved Bear",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ノ４ス５ラ５ア５",
+        "effect": "Goldfish Lantern",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ラ６ウ２エ６ニ３",
+        "effect": "Master's Lantern",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ナ８ク８ナ４マ９",
+        "effect": "Gold Emblem",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ク３ヌ９ヨ２イ３",
+        "effect": "Takoyaki Tray",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ヌ２ル７ト１セ９",
+        "effect": "Dune Sand",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "サ１ウ７ユ５ナ４",
+        "effect": "Vintage Parasol",
+        "bgcolor": "#FFF"
+    },
+    {
+        "key": "ニ３ネ１ケ８ク７",
+        "effect": "Terracotta Figure",
+        "bgcolor": "#B2B2B2"
+    },
+    {
+        "key": "ネ９ウ２タ６タ４",
+        "effect": "Red Hibiscus",
+        "bgcolor": "#FFF"
+    }
+
+]}
